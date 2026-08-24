@@ -1,0 +1,9 @@
+city,state,store_count,store_numbers,latitude,longitude,resolved_city,resolved_state,verification_status
+Quito,Pichincha,18,"1,2,3,4,6,7,8,9,10,17,18,20,44,45,46,47,48,49",-0.2201641,-78.5123274,Quito,Pichincha,verified
+Guayaquil,Guayas,8,"24,26,28,29,30,32,34,51",-2.1900572,-79.8868669,Guayaquil,Guayas,verified
+Santo Domingo,Santo Domingo de los Tsachilas,3,"5,16,21",-0.2475027,-79.1713171,Santo Domingo,Santo Domingo de los Tsachilas,verified
+Cuenca,Azuay,3,"37,39,42",-2.8974072,-79.0041726,Cuenca,Azuay,verified
+Latacunga,Cotopaxi,2,"12,13",-0.9340311,-78.6145758,Latacunga,Cotopaxi,verified
+Ambato,Tungurahua,2,"23,50",-1.2422413,-78.6287594,Ambato,Tungurahua,verified
+Manta,Manabi,2,"52,53",-1.0320063,-80.8169311,Manta,Manabi,verified
+Machala,El Oro,2,"40,41",-3.3148937,-79.9512804,Machala,El Oro,verified

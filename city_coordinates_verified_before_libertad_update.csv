@@ -1,0 +1,23 @@
+city,state,latitude,longitude,display_name,verification_status
+Ambato,Tungurahua,-1.2422413,-78.6287594,"Ambato, Tungurahua, Ecuador",verified
+Babahoyo,Los Rios,-1.8762599,-79.5068917,"Babahoyo, Los Ríos, Ecuador",verified
+Cayambe,Pichincha,-0.0036006,-78.0476233,"Cayambe, Pichincha, Ecuador",verified
+Cuenca,Azuay,-2.8974072,-79.0041726,"Cuenca, Azuay, 010101, Ecuador",verified
+Daule,Guayas,-1.9200068,-79.9129307,"Daule, Guayas, Ecuador",verified
+El Carmen,Manabi,-0.4809541,-79.5741548,"El Carmen, Manabí, Ecuador",verified
+Esmeraldas,Esmeraldas,0.9668153,-79.6523847,"Esmeraldas, Ecuador",verified
+Guaranda,Bolivar,-1.4398571,-79.0576662,"Guaranda, Bolívar, Ecuador",verified
+Guayaquil,Guayas,-2.1900572,-79.8868669,"Guayaquil, Guayas, Ecuador",verified
+Ibarra,Imbabura,0.5159369,-78.1329448,"Ibarra, Imbabura, Ecuador",verified
+Latacunga,Cotopaxi,-0.9340311,-78.6145758,"Latacunga, Cotopaxi, Ecuador",verified
+Libertad,Guayas,-1.8522205,-79.7604259,"Libertad, Parroquia La Victoria, Salitre, Guayas, Ecuador",needs_manual_verification
+Loja,Loja,-3.996845,-79.2016661,"Loja, 110108, Ecuador",verified
+Machala,El Oro,-3.3148937,-79.9512804,"Machala, El Oro, Ecuador",verified
+Manta,Manabi,-1.0320063,-80.8169311,"Manta, Manabí, Ecuador",verified
+Playas,Guayas,-2.5937913,-80.4261454,"Playas, Guayas, Ecuador",verified
+Puyo,Pastaza,-1.4854777,-77.9969666,"Puyo, Pastaza, Ecuador",verified
+Quevedo,Los Rios,-1.0669701,-79.4776812,"Quevedo, Los Ríos, Ecuador",verified
+Quito,Pichincha,-0.2201641,-78.5123274,"Quito, Pichincha, 170130, Ecuador",verified
+Riobamba,Chimborazo,-1.6716698,-78.6607421,"Riobamba, Chimborazo, Ecuador",verified
+Salinas,Santa Elena,-2.2612497,-80.9237973,"Salinas, Santa Elena, 241550, Ecuador",verified
+Santo Domingo,Santo Domingo de los Tsachilas,-0.2475027,-79.1713171,"Santo Domingo, Santo Domingo de los Tsachilas, Santo Domingo, Santo Domingo de los Tsáchilas, 230102, Ecuador",verified

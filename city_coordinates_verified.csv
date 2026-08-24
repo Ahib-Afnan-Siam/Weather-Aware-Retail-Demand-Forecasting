@@ -1,0 +1,23 @@
+city,state,latitude,longitude,display_name,verification_status,resolved_city,resolved_state,verification_note
+Ambato,Tungurahua,-1.2422413,-78.6287594,"Ambato, Tungurahua, Ecuador",verified,Ambato,Tungurahua,City/state location provisionally verified using geographic consistency of the geocoding result.
+Babahoyo,Los Rios,-1.8762599,-79.5068917,"Babahoyo, Los Ríos, Ecuador",verified,Babahoyo,Los Rios,City/state location provisionally verified using geographic consistency of the geocoding result.
+Cayambe,Pichincha,-0.0036006,-78.0476233,"Cayambe, Pichincha, Ecuador",verified,Cayambe,Pichincha,City/state location provisionally verified using geographic consistency of the geocoding result.
+Cuenca,Azuay,-2.8974072,-79.0041726,"Cuenca, Azuay, 010101, Ecuador",verified,Cuenca,Azuay,City/state location provisionally verified using geographic consistency of the geocoding result.
+Daule,Guayas,-1.9200068,-79.9129307,"Daule, Guayas, Ecuador",verified,Daule,Guayas,City/state location provisionally verified using geographic consistency of the geocoding result.
+El Carmen,Manabi,-0.4809541,-79.5741548,"El Carmen, Manabí, Ecuador",verified,El Carmen,Manabi,City/state location provisionally verified using geographic consistency of the geocoding result.
+Esmeraldas,Esmeraldas,0.9668153,-79.6523847,"Esmeraldas, Ecuador",verified,Esmeraldas,Esmeraldas,City/state location provisionally verified using geographic consistency of the geocoding result.
+Guaranda,Bolivar,-1.4398571,-79.0576662,"Guaranda, Bolívar, Ecuador",verified,Guaranda,Bolivar,City/state location provisionally verified using geographic consistency of the geocoding result.
+Guayaquil,Guayas,-2.1900572,-79.8868669,"Guayaquil, Guayas, Ecuador",verified,Guayaquil,Guayas,City/state location provisionally verified using geographic consistency of the geocoding result.
+Ibarra,Imbabura,0.5159369,-78.1329448,"Ibarra, Imbabura, Ecuador",verified,Ibarra,Imbabura,City/state location provisionally verified using geographic consistency of the geocoding result.
+Latacunga,Cotopaxi,-0.9340311,-78.6145758,"Latacunga, Cotopaxi, Ecuador",verified,Latacunga,Cotopaxi,City/state location provisionally verified using geographic consistency of the geocoding result.
+Libertad,Guayas,-2.233,-80.91039,"Libertad, Parroquia La Victoria, Salitre, Guayas, Ecuador",verified_with_location_correction,La Libertad,Santa Elena,"Kaggle dataset records the city as 'Libertad' and state as 'Guayas'. Geographic and Corporacion Favorita evidence indicates this store corresponds to La Libertad, Santa Elena. The Nominatim result for Libertad in Salitre was therefore rejected."
+Loja,Loja,-3.996845,-79.2016661,"Loja, 110108, Ecuador",verified,Loja,Loja,City/state location provisionally verified using geographic consistency of the geocoding result.
+Machala,El Oro,-3.3148937,-79.9512804,"Machala, El Oro, Ecuador",verified,Machala,El Oro,City/state location provisionally verified using geographic consistency of the geocoding result.
+Manta,Manabi,-1.0320063,-80.8169311,"Manta, Manabí, Ecuador",verified,Manta,Manabi,City/state location provisionally verified using geographic consistency of the geocoding result.
+Playas,Guayas,-2.5937913,-80.4261454,"Playas, Guayas, Ecuador",verified,Playas,Guayas,City/state location provisionally verified using geographic consistency of the geocoding result.
+Puyo,Pastaza,-1.4854777,-77.9969666,"Puyo, Pastaza, Ecuador",verified,Puyo,Pastaza,City/state location provisionally verified using geographic consistency of the geocoding result.
+Quevedo,Los Rios,-1.0669701,-79.4776812,"Quevedo, Los Ríos, Ecuador",verified,Quevedo,Los Rios,City/state location provisionally verified using geographic consistency of the geocoding result.
+Quito,Pichincha,-0.2201641,-78.5123274,"Quito, Pichincha, 170130, Ecuador",verified,Quito,Pichincha,City/state location provisionally verified using geographic consistency of the geocoding result.
+Riobamba,Chimborazo,-1.6716698,-78.6607421,"Riobamba, Chimborazo, Ecuador",verified,Riobamba,Chimborazo,City/state location provisionally verified using geographic consistency of the geocoding result.
+Salinas,Santa Elena,-2.2612497,-80.9237973,"Salinas, Santa Elena, 241550, Ecuador",verified,Salinas,Santa Elena,City/state location provisionally verified using geographic consistency of the geocoding result.
+Santo Domingo,Santo Domingo de los Tsachilas,-0.2475027,-79.1713171,"Santo Domingo, Santo Domingo de los Tsachilas, Santo Domingo, Santo Domingo de los Tsáchilas, 230102, Ecuador",verified,Santo Domingo,Santo Domingo de los Tsachilas,City/state location provisionally verified using geographic consistency of the geocoding result.
